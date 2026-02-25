@@ -1,112 +1,189 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Distribuidora García</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #111;
-            color: white;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Distribuidora García</title>
 
-        header {
-            background: black;
-            padding: 20px;
-            text-align: center;
-            font-size: 28px;
-            font-weight: bold;
-            letter-spacing: 2px;
-        }
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
 
-        .container {
-            max-width: 1100px;
-            margin: auto;
-            padding: 40px 20px;
-        }
+header{
+    background:#000;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
 
-        .product-card {
-            background: #1c1c1c;
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 0 20px rgba(255,255,255,0.1);
-            transition: 0.3s;
-            max-width: 350px;
-            margin: auto;
-        }
+nav{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
 
-        .product-card:hover {
-            transform: scale(1.03);
-        }
+nav a{
+    color:white;
+    padding:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
 
-        .product-card img {
-            width: 100%;
-            display: block;
-        }
+nav a:hover{
+    background:#444;
+}
 
-        .product-info {
-            padding: 20px;
-            text-align: center;
-        }
+section{
+    padding:40px 20px;
+    text-align:center;
+}
 
-        .product-info h2 {
-            margin: 10px 0;
-        }
+h2{
+    margin-bottom:30px;
+}
 
-        .price {
-            font-size: 22px;
-            color: #00ff88;
-            margin: 10px 0;
-        }
+.productos{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
 
-        .btn {
-            display: inline-block;
-            padding: 12px 25px;
-            background: #00ff88;
-            color: black;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
+.card{
+    background:white;
+    width:250px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
 
-        .btn:hover {
-            background: white;
-        }
+.card img{
+    width:100%;
+    border-radius:10px;
+}
 
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: black;
-            margin-top: 50px;
-            font-size: 14px;
-            color: #aaa;
-        }
-    </style>
+.boton{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 15px;
+    background:black;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.boton:hover{
+    background:#444;
+}
+
+footer{
+    background:black;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    text-decoration:none;
+    font-weight:bold;
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    DISTRIBUIDORA GARCÍA
+    <h1>Distribuidora García</h1>
+    <p>Calidad y confianza para ti</p>
 </header>
 
-<div class="container">
-    <div class="product-card">
-        <img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/tenis-ejemplo.jpg" alt="Tenis Nike">
-        <div class="product-info">
-            <h2>Tenis Nike Air</h2>
-            <p>Tenis deportivos originales, cómodos y resistentes. Perfectos para uso diario y deporte.</p>
-            <div class="price">RD$ 3,500</div>
-            <a class="btn" href="https://wa.me/18090000000" target="_blank">Comprar por WhatsApp</a>
+<nav>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#hogar">Hogar</a>
+    <a href="#personal">Personal</a>
+    <a href="#ropa">Ropa y Calzado</a>
+    <a href="#pc">Piezas PC</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="catalogo">
+    <h2>Catálogo General</h2>
+    <p>Aquí aparecerán todos los productos que irás agregando.</p>
+</section>
+
+<section id="hogar">
+    <h2>Productos del Hogar</h2>
+    <div class="productos">
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Producto Hogar</h3>
+            <p>$20 USD</p>
+            <a href="#" class="boton">Comprar</a>
         </div>
     </div>
-</div>
+</section>
+
+<section id="personal">
+    <h2>Productos Personales</h2>
+    <div class="productos">
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Producto Personal</h3>
+            <p>$15 USD</p>
+            <a href="#" class="boton">Comprar</a>
+        </div>
+    </div>
+</section>
+
+<section id="ropa">
+    <h2>Ropa y Calzado</h2>
+    <div class="productos">
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Tenis Nike</h3>
+            <p>$80 USD</p>
+            <a href="#" class="boton">Comprar</a>
+        </div>
+    </div>
+</section>
+
+<section id="pc">
+    <h2>Piezas para PC</h2>
+    <div class="productos">
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="">
+            <h3>Procesador i5</h3>
+            <p>$120 USD</p>
+            <a href="#" class="boton">Comprar</a>
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto y Pagos</h2>
+    <p>📞 WhatsApp: 809-000-0000</p>
+    <p>🏦 Transferencia bancaria:</p>
+    <p>Banco: Banreservas</p>
+    <p>Cuenta: 0000000000</p>
+    <p>Nombre: Edwin García</p>
+</section>
 
 <footer>
     © 2026 Distribuidora García - Todos los derechos reservados
 </footer>
+
+<a class="whatsapp" href="https://wa.me/18090000000" target="_blank">W</a>
 
 </body>
 </html>
